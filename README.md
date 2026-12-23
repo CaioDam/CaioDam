@@ -1,29 +1,23 @@
-<h1>🍜Bem-Vindo ao meu perfil🍜</h1>
+# Olá! Eu sou o Caio Damasceno 👋
 
-<br>
+🎓 Estudante de **Sistemas de Informação — 7º período**.
 
-📘 Atualmente no 7° período de S.I
+💻 Desenvolvedor em formação, com foco em desenvolvimento Full Stack e construção de aplicações web.
 
-<br>
+### Sobre mim
 
-📌Postando atividades e projetos pessoais
+Tenho experiência prática com desenvolvimento de sistemas utilizando Python, Django, JavaScript e PostgreSQL. Gosto de desenvolver soluções que resolvam problemas reais, trabalhar com bancos de dados e aprimorar minhas habilidades em desenvolvimento web.
 
-<br>
+Atualmente, estou aprofundando meus conhecimentos em React e desenvolvimento de APIs.
 
-🎧-------------------------------------------------- Sobre Mim --------------------------------------------------😟
-![image](https://github.com/user-attachments/assets/7d97e3b6-4687-4cfa-985f-a1cdae2e6683)
+### Tecnologias e ferramentas
 
-<br>
+- **Linguagens:** Python, JavaScript, HTML e CSS.
+- **Backend:** Django, Django REST Framework.
+- **Frontend:** React (em aprendizado).
+- **Banco de dados:** PostgreSQL e SQL.
+- **Ferramentas:** Git, GitHub e Postman.
 
-🌸-------------------------------------------------- Atualmente o que já aprendi -------------------------------------------------- 🌸
+### Objetivo
 
-<br>
-
-![image](https://github.com/user-attachments/assets/40545cbe-ab5f-4019-a72d-afe338b38922)
-
-
-<br>
-
-🏮-------------------------------------------------- Meus Certificados --------------------------------------------------🏮
-![image](https://github.com/user-attachments/assets/9a172f31-7d29-4fb7-8dd3-e4bf654eb012)
-
+Busco oportunidades de estágio ou desenvolvimento júnior na área de tecnologia, onde possa contribuir com projetos reais e continuar evoluindo profissionalmente.
