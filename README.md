@@ -1,23 +1,57 @@
-# Olá! Eu sou o Caio Damasceno 👋
+# Olá! Eu sou Caio Damasceno 👋
 
 🎓 Estudante de **Sistemas de Informação — 7º período**.
 
-💻 Desenvolvedor em formação, com foco em desenvolvimento Full Stack e construção de aplicações web.
+💻 Interessado em tecnologia, desenvolvimento de sistemas e soluções de TI.
 
-### Sobre mim
+## 👨‍💻 Sobre mim
 
-Tenho experiência prática com desenvolvimento de sistemas utilizando Python, Django, JavaScript e PostgreSQL. Gosto de desenvolver soluções que resolvam problemas reais, trabalhar com bancos de dados e aprimorar minhas habilidades em desenvolvimento web.
+Sou estudante de Sistemas de Informação e tenho experiência prática na área de Tecnologia da Informação, atuando com desenvolvimento de sistemas, manutenção de funcionalidades, banco de dados e suporte técnico.
 
-Atualmente, estou aprofundando meus conhecimentos em React e desenvolvimento de APIs.
+Durante minha experiência profissional, trabalhei com sistemas internos utilizando Django e PostgreSQL, participei do desenvolvimento de aplicações e prestei suporte técnico a usuários.
 
-### Tecnologias e ferramentas
+Atualmente, busco uma oportunidade de **estágio em TI**, onde possa aplicar meus conhecimentos, adquirir novas experiências e contribuir com a equipe.
 
-- **Linguagens:** Python, JavaScript, HTML e CSS.
-- **Backend:** Django, Django REST Framework.
-- **Frontend:** React (em aprendizado).
-- **Banco de dados:** PostgreSQL e SQL.
-- **Ferramentas:** Git, GitHub e Postman.
+## 🛠️ Conhecimentos técnicos
 
-### Objetivo
+**Linguagens**
+- Python
+- JavaScript
+- HTML5
+- CSS3
+- SQL
 
-Busco oportunidades de estágio ou desenvolvimento júnior na área de tecnologia, onde possa contribuir com projetos reais e continuar evoluindo profissionalmente.
+**Desenvolvimento**
+- Django
+- APIs REST
+- React (em aprendizado)
+
+**Banco de dados**
+- PostgreSQL
+
+**Ferramentas**
+- Git e GitHub
+- Postman
+- VS Code
+- Power BI (básico)
+
+**Outras áreas**
+- Suporte técnico
+- Manutenção e gerenciamento de sistemas
+- Atendimento a usuários
+- Hardware e software
+
+## 📚 Formação
+
+- Bacharelado em Sistemas de Informação — 7º período.
+
+## 🏅 Certificações e experiências
+
+- NASA International Space Apps Challenge 2025.
+- Formação complementar em Suporte de Hardware.
+
+## 📫 Contato
+
+- GitHub: https://github.com/CaioDam
+- LinkedIn: [Adicione seu LinkedIn]
+- E-mail: [Adicione seu e-mail profissional]
